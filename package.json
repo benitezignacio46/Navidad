@@ -1,0 +1,7 @@
+{
+  "name": "regalo-navidad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Página navideña con regalo interactivo que asigna un rol de Discord (Vercel)",
+  "engines": { "node": ">=18" }
+}
